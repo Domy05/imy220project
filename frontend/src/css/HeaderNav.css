@@ -1,0 +1,25 @@
+/* moved from components */
+body.theme-light {
+  background: #f4f6fb;
+  color: #19325c;
+}
+body.theme-dark {
+  background: #19325c;
+  color: #f4f6fb;
+}
+
+.theme-toggle-btn {
+  margin-left: auto;
+  background: #19325c;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  box-shadow: 0 1px 4px rgba(20, 40, 80, 0.08);
+  transition: background 0.2s, color 0.2s;
+}
+.theme-dark .theme-toggle-btn {
+  background: #f4f6fb;
+  color: #19325c;
+}
+
+/* Removed fixed positioning - using TailwindCSS for layout */
